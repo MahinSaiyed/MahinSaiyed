@@ -45,11 +45,51 @@
 
 ## 📂 Key Projects
 
-| Project | Role / Tech | Highlights |
+### 🌐 Live Production Websites & Visiting Card Portal
+| Project | Tech / Platform | Live URL & Repository |
 | :--- | :--- | :--- |
-| **LMS – Manual QA Testing** | Manual QA, Functional & UI Testing | Performed end-to-end functional and UI testing of LMS features and user flows; identified, verified, and reported bugs to elevate product stability. |
-| **AlwinCorps – Business Website** | WordPress, Responsive Design | Developed a professional WordPress business website showcasing services and company profile with responsive layout, content management, and speed optimization. |
-| **Royal Stores & FabriBond Plus** | HTML5, CSS3, JavaScript, GA4, Netlify | Built and deployed production web storefronts ([royal-stores.netlify.app](https://royal-stores.netlify.app/) & [fabribond.netlify.app](https://fabribond.netlify.app/)) with custom product catalogs and analytics tracking. |
+| **Royal Stores — Visiting Card & E-Commerce Website** | HTML5, CSS3, JS, GA4, WhatsApp Checkout | [Live (Netlify)](https://royal-stores.netlify.app/) • [QR Code Site (GitHub Pages)](https://mahinsaiyed.github.io/) • [GitHub Repo](https://github.com/MahinSaiyed/royal-stores-visiting-card-website) |
+| **FabriBond Plus — Vulcanized Repair Sheet Website** | HTML5, CSS3, JS, Multilingual (EN/HI/GU) | [Live (Netlify)](https://fabribond.netlify.app/) • [GitHub Repo](https://github.com/MahinSaiyed/FABRIBONS) |
+| **AlwinCorps — Business Website** | WordPress, Responsive Design, SEO | [Live Website](https://alwincorps.com/) • [GitHub Repo](https://github.com/MahinSaiyed/alwincorps.com) |
+| **SaiyedWebCoders — Web Agency Website** | HTML5, CSS3, JavaScript, Netlify | [Live Website](https://saiyedwebcoders.netlify.app/) |
+
+---
+
+### 🛍️ Live E-Commerce Product Storefronts (Royal Stores Catalog)
+Direct product pages built with dynamic option selectors, pricing calculators, customer reviews, and WhatsApp order checkout:
+
+| # | Product Name | Brand / Category | Direct Product Link |
+| :-: | :--- | :--- | :--- |
+| **1** | **TONI Brand Wire Zipper Runners** *(No. 5, 7, 8, 10)* | TONI Original | [View Product ↗](https://royal-stores.netlify.app/product.html?id=sun-runners) |
+| **2** | **Jeans Two-Part Metal Buttons** *(100 Pcs Pack)* | Royal Accessories | [View Product ↗](https://royal-stores.netlify.app/product.html?id=jeans-buttons) |
+| **3** | **Premium Brass Metal Jeans Zippers** *(50 Pcs)* | Royal Denim Accessories | [View Product ↗](https://royal-stores.netlify.app/product.html?id=brass-zippers) |
+| **4** | **Heavy-Duty Jacket & Outerwear Zippers** *(26" & 28")* | Outerwear Hardware | [View Product ↗](https://royal-stores.netlify.app/product.html?id=jacket-zippers) |
+| **5** | **FabriBond Plus Vulcanized Repair Sheet + Velcro** | FabriBond Plus | [View Product ↗](https://royal-stores.netlify.app/product.html?id=fabribond-velcro) |
+| **6** | **Megibha Heavy-Duty Tailoring Elastic Roll** *(90 Ft)* | Megibha Original | [View Product ↗](https://royal-stores.netlify.app/product.html?id=megibha-elastic) |
+| **7** | **KANAM 4-Part Metal Snap Buttons for Jackets** *(3x3, 8x8)* | KANAM Brand | [View Product ↗](https://royal-stores.netlify.app/product.html?id=kanam-buttons) |
+
+---
+
+### 🛠️ Completed Projects & Open Source Repositories
+| Project | Tech Stack | Description & Link |
+| :--- | :--- | :--- |
+| **PHP-SQL Shoe Store** | PHP (MVC), MySQL, HTML/CSS | Online shoe store with database-backed shopping cart & order persistence — [GitHub Repo](https://github.com/MahinSaiyed/PHP-SQL-shoe-store) • [Live Demo](https://mahinsaiyed.github.io/PHP-SQL-shoe-store/) |
+| **Hello Visitor (WP Plugin)** | PHP, WordPress Shortcodes | WordPress plugin that greets visitors by name via shortcode or header display — [GitHub Repo](https://github.com/MahinSaiyed/Hello-Visitor) |
+| **Custom WordPress Plugin (`plugin-1.1`)** | PHP, WordPress | Custom WordPress plugin development & extension utilities — [GitHub Repo](https://github.com/MahinSaiyed/plugin-1.1) |
+| **Smart Motion & Distance Alert System** | Python, ESP32, Sensors | ESP32 proximity & motion detection system using Ultrasonic Sensor, MPU6050, NeoPixel & Buzzer — [GitHub Repo](https://github.com/MahinSaiyed/Smart-Motion-and-Distance-Alert-System) |
+| **cleanInput-PHP** | PHP, Security | Server-side input sanitization & validation form using `htmlspecialchars`, `trim` & `stripslashes` — [GitHub Repo](https://github.com/MahinSaiyed/cleanInput-PHP) |
+| **Cona** | PHP, Web | College web development project — [GitHub Repo](https://github.com/MahinSaiyed/Cona) |
+| **My First Marketplace** | JavaScript, Web | Frontend marketplace interface prototype — [GitHub Repo](https://github.com/MahinSaiyed/My-Frist-Market-Place-) |
+| **Form-py** | Python | Python form handling & validation utility — [GitHub Repo](https://github.com/MahinSaiyed/Form-py) |
+| **Personal Portfolio Templates** | HTML5, CSS3 | Earlier portfolio site builds — [Mahin-s-Portfolio](https://github.com/MahinSaiyed/Mahin-s-Portfolio) • [My-Portfolio-Website](https://github.com/MahinSaiyed/My-Portfolio-Website) |
+
+---
+
+### 🚧 Ongoing / Currently Building Projects
+- **🧪 LMS – Manual QA Testing & WordPress Development** *(Active at Hanaya Skills Pvt. Ltd.)*: End-to-end functional/UI testing of WordPress-based LMS features, user flows, and bug reporting.
+- **🤖 Social Growth Engine** *(In Development — Python)*: Automated content rendering, audio/branding generation, and multi-platform scheduling pipeline.
+- **⚡ ESP32 Smart Switch** *(In Development — C++ / IoT)*: Embedded IoT smart switching hardware & firmware controller.
+- **🎮 Browser 3D Open-World Game** *(Prototype — HTML5 / WebGL)*: Lightweight 3D browser-based open-world driving & exploration prototype.
 
 ---
 
