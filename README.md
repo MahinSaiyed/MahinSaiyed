@@ -45,13 +45,14 @@
 
 ## 📂 Key Projects
 
-### 🌐 Live Production Websites & Visiting Card Portal
-| Project | Tech / Platform | Live URL & Repository |
+### 🌟 Flagship SaaS & Client Projects
+| Project | Role / Tech | Highlights |
 | :--- | :--- | :--- |
-| **Royal Stores — Visiting Card & E-Commerce Website** | HTML5, CSS3, JS, GA4, WhatsApp Checkout | [Live (Netlify)](https://royal-stores.netlify.app/) • [QR Code Site (GitHub Pages)](https://mahinsaiyed.github.io/) • [GitHub Repo](https://github.com/MahinSaiyed/royal-stores-visiting-card-website) |
-| **FabriBond Plus — Vulcanized Repair Sheet Website** | HTML5, CSS3, JS, Multilingual (EN/HI/GU) | [Live (Netlify)](https://fabribond.netlify.app/) • [GitHub Repo](https://github.com/MahinSaiyed/FABRIBONS) |
-| **AlwinCorps — Business Website** | WordPress, Responsive Design, SEO | [Live Website](https://alwincorps.com/) • [GitHub Repo](https://github.com/MahinSaiyed/alwincorps.com) |
-| **SaiyedWebCoders — Web Agency Website** | HTML5, CSS3, JavaScript, Netlify | [Live Website](https://saiyedwebcoders.netlify.app/) |
+| **LMS – Manual QA Testing (SaaS Platform)** | Manual QA, WordPress LMS, Functional & UI Testing | Large-scale multi-role SaaS Learning Management System. Performed end-to-end functional, regression, and UI testing of assessments, quizzes, batches, enrollments, and user flows; identified, documented, and verified bugs to elevate product quality. |
+| **AlwinCorps – Business Website** | WordPress, Responsive Design, SEO | Developed a professional WordPress business website showcasing services and company profile with responsive layout, content management, and speed optimization — [Live Website](https://alwincorps.com/) • [GitHub Repo](https://github.com/MahinSaiyed/alwincorps.com) |
+| **Royal Stores — Visiting Card & E-Commerce Website** | HTML5, CSS3, JS, GA4, WhatsApp Checkout | Built and deployed production digital visiting card & wholesale catalog storefront — [Live (Netlify)](https://royal-stores.netlify.app/) • [QR Code Site (GitHub Pages)](https://mahinsaiyed.github.io/) • [GitHub Repo](https://github.com/MahinSaiyed/royal-stores-visiting-card-website) |
+| **FabriBond Plus — Vulcanized Repair Sheet Website** | HTML5, CSS3, JS, Multilingual (EN/HI/GU) | Official product landing page & B2B/D2C showcase — [Live (Netlify)](https://fabribond.netlify.app/) • [GitHub Repo](https://github.com/MahinSaiyed/FABRIBONS) |
+| **SaiyedWebCoders — Web Agency Website** | HTML5, CSS3, JavaScript, Netlify | Agency portfolio & web development showcase — [Live Website](https://saiyedwebcoders.netlify.app/) |
 
 ---
 
